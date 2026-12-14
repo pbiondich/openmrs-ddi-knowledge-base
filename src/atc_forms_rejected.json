@@ -1,0 +1,257 @@
+{
+ "description": "Precise-ingredient forms that carry an ATC code derive_atc.py did not give to the ingredient, because the form does not name the same substance as the ingredient or as every drug on its RxCUI. Kept for review (issue #12).",
+ "count": 14,
+ "rejected": {
+  "1011": {
+   "ingredient": "lymphocyte immune globulin, anti-thymocyte globulin",
+   "drugs": [
+    "Antilymphocyte immunoglobulin (horse)",
+    "Antithymocyte immunoglobulin (rabbit)"
+   ],
+   "forms": [
+    {
+     "rxcui": "107044",
+     "name": "rabbit anti-human T-lymphocyte globulin",
+     "atc": [
+      "L04AA04"
+     ]
+    },
+    {
+     "rxcui": "91601",
+     "name": "lymphocyte immune globulin, anti-thymocyte globulin, equine",
+     "atc": [
+      "L04AA03"
+     ]
+    }
+   ]
+  },
+  "1310124": {
+   "ingredient": "gallium",
+   "drugs": [
+    "Gallium citrate ga-67",
+    "Gallium chloride Ga-67",
+    "Gallium nitrate"
+   ],
+   "forms": [
+    {
+     "rxcui": "272758",
+     "name": "gallium 67 citrate",
+     "atc": [
+      "V09HX01"
+     ]
+    }
+   ]
+  },
+  "1311633": {
+   "ingredient": "thallium",
+   "drugs": [
+    "Thallous Chloride",
+    "Thallous chloride tl-201"
+   ],
+   "forms": [
+    {
+     "rxcui": "91588",
+     "name": "thallous chloride Tl201",
+     "atc": [
+      "V09GX01"
+     ]
+    }
+   ]
+  },
+  "1362699": {
+   "ingredient": "indium",
+   "drugs": [
+    "Indium In-111 oxyquinoline",
+    "Indium In-111 pentetreotide"
+   ],
+   "forms": [
+    {
+     "rxcui": "1724429",
+     "name": "indium In-111 pentetreotide",
+     "atc": [
+      "V09IB01"
+     ]
+    }
+   ]
+  },
+  "14448": {
+   "ingredient": "3-iodobenzylguanidine",
+   "drugs": [
+    "Iobenguane (I-123)",
+    "Iobenguane (I-131)"
+   ],
+   "forms": [
+    {
+     "rxcui": "1426748",
+     "name": "iobenguane I-123",
+     "atc": [
+      "V09IX01"
+     ]
+    },
+    {
+     "rxcui": "2053281",
+     "name": "iobenguane I-131",
+     "atc": [
+      "V09IX02",
+      "V10XA02"
+     ]
+    }
+   ]
+  },
+  "1599832": {
+   "ingredient": "C1 esterase inhibitor",
+   "drugs": [
+    "Conestat alfa",
+    "Human C1-esterase inhibitor"
+   ],
+   "forms": [
+    {
+     "rxcui": "1599831",
+     "name": "C1 esterase inhibitor (recombinant)",
+     "atc": [
+      "B06AC04"
+     ]
+    },
+    {
+     "rxcui": "809864",
+     "name": "C1 esterase inhibitor (human)",
+     "atc": [
+      "B06AC01"
+     ]
+    }
+   ]
+  },
+  "1797118": {
+   "ingredient": "dotatate",
+   "drugs": [
+    "Lutetium Lu 177 dotatate",
+    "Dotatate gallium ga-68",
+    "Dotatate"
+   ],
+   "forms": [
+    {
+     "rxcui": "1999335",
+     "name": "lutetium Lu 177 dotatate",
+     "atc": [
+      "V10XX04"
+     ]
+    }
+   ]
+  },
+  "2221": {
+   "ingredient": "cellulose",
+   "drugs": [
+    "Sodium cellulose phosphate"
+   ],
+   "forms": [
+    {
+     "rxcui": "2481135",
+     "name": "cellulose, oxidized",
+     "atc": [
+      "B02BC02"
+     ]
+    }
+   ]
+  },
+  "2449": {
+   "ingredient": "choline",
+   "drugs": [
+    "Choline salicylate"
+   ],
+   "forms": [
+    {
+     "rxcui": "4918",
+     "name": "glycerylphosphorylcholine",
+     "atc": [
+      "N07AX02"
+     ]
+    }
+   ]
+  },
+  "2588949": {
+   "ingredient": "gozetotide",
+   "drugs": [
+    "Ga 68 psma-11",
+    "Gallium Ga-68 gozetotide"
+   ],
+   "forms": [
+    {
+     "rxcui": "2586016",
+     "name": "gallium GA-68 gozetotide",
+     "atc": [
+      "V09IX14"
+     ]
+    }
+   ]
+  },
+  "263010": {
+   "ingredient": "tositumomab",
+   "drugs": [
+    "Tositumomab",
+    "Tositumomab (I-131)"
+   ],
+   "forms": [
+    {
+     "rxcui": "234449",
+     "name": "iodine-131-tositumomab",
+     "atc": [
+      "V10XA53"
+     ]
+    }
+   ]
+  },
+  "4385": {
+   "ingredient": "fibrinogen",
+   "drugs": [
+    "Fibrinogen human"
+   ],
+   "forms": [
+    {
+     "rxcui": "314623",
+     "name": "fibrinogen,I-125",
+     "atc": [
+      "V09GB01"
+     ]
+    }
+   ]
+  },
+  "6057": {
+   "ingredient": "isosorbide",
+   "drugs": [
+    "Isosorbide"
+   ],
+   "forms": [
+    {
+     "rxcui": "28004",
+     "name": "isosorbide mononitrate",
+     "atc": [
+      "C01DA14"
+     ]
+    }
+   ]
+  },
+  "9884": {
+   "ingredient": "sodium iodide",
+   "drugs": [
+    "Sodium iodide"
+   ],
+   "forms": [
+    {
+     "rxcui": "91531",
+     "name": "sodium iodide I123",
+     "atc": [
+      "V09FX02"
+     ]
+    },
+    {
+     "rxcui": "91535",
+     "name": "sodium iodide I131",
+     "atc": [
+      "V09FX03",
+      "V10XA01"
+     ]
+    }
+   ]
+  }
+ }
+}
