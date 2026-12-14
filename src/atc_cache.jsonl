@@ -349,7 +349,7 @@
 {"rxcui": "1546438", "atc": ["D11AA01"]}
 {"rxcui": "1546450", "atc": []}
 {"rxcui": "1546451", "atc": ["V08AA04"]}
-{"rxcui": "1546458", "atc": []}
+{"rxcui": "1546458", "atc": ["A06AB08"], "via": [{"rxcui": "33688", "name": "picosulfate sodium"}]}
 {"rxcui": "1547099", "atc": ["N05CJ01"]}
 {"rxcui": "1547220", "atc": ["A16AX10"]}
 {"rxcui": "1547545", "atc": ["L01FF02"]}
@@ -663,7 +663,7 @@
 {"rxcui": "214342", "atc": ["V03AE07"]}
 {"rxcui": "214354", "atc": ["C09CA06"]}
 {"rxcui": "214355", "atc": []}
-{"rxcui": "214461", "atc": []}
+{"rxcui": "214461", "atc": ["V04CD04"], "via": [{"rxcui": "1927940", "name": "corticotropin-releasing factor, human"}]}
 {"rxcui": "214470", "atc": ["L01XX29"]}
 {"rxcui": "214485", "atc": []}
 {"rxcui": "214549", "atc": []}
@@ -1384,7 +1384,7 @@
 {"rxcui": "42405", "atc": ["L04AG01"]}
 {"rxcui": "42463", "atc": ["C10AA03"]}
 {"rxcui": "4249", "atc": ["B02BD04"]}
-{"rxcui": "42547", "atc": []}
+{"rxcui": "42547", "atc": ["M01CB01"], "via": [{"rxcui": "4981", "name": "gold sodium thiomalate"}]}
 {"rxcui": "4256", "atc": ["B02BD08"]}
 {"rxcui": "4257", "atc": ["B02BD02"]}
 {"rxcui": "42588", "atc": ["A05AA01"], "via": [{"rxcui": "2323", "name": "chenodeoxycholic acid"}]}
@@ -1631,7 +1631,7 @@
 {"rxcui": "623400", "atc": ["N03AX18"]}
 {"rxcui": "62349", "atc": ["C03CC01"], "via": [{"rxcui": "4109", "name": "ethacrynic acid"}]}
 {"rxcui": "62372", "atc": ["D03AX05", "M09AX01", "R01AX09", "S01KA01"], "via": [{"rxcui": "5463", "name": "hyaluronic acid"}]}
-{"rxcui": "62427", "atc": []}
+{"rxcui": "62427", "atc": ["A05AA02"], "via": [{"rxcui": "11065", "name": "ursodiol"}]}
 {"rxcui": "6313", "atc": ["V03AF03"], "via": [{"rxcui": "225852", "name": "leucovorin calcium"}]}
 {"rxcui": "632", "atc": ["L01DC03"]}
 {"rxcui": "636827", "atc": ["R05CA09"]}

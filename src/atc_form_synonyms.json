@@ -1,0 +1,41 @@
+{
+ "note": "Precise-ingredient forms derive_atc.py accepts although their RxNorm name differs from the ingredient's, because RxNorm uses the US name and the knowledge base the international one (ursodiol is ursodeoxycholic acid). Each was confirmed on 2026-12-14 against the WHO ATC index: who_name is the name WHO gives the code, and it is the knowledge-base drug's own name, or for picosulfate the sodium salt of it, which a CIEL concept linked to the drug also names. Not a clinical judgment, a naming one. Corticorelin: WHO's code covers corticorelin as such, RxNorm's form is the human one, and the knowledge-base row spans human and ovine products (issue #12).",
+ "entries": [
+  {
+   "rxcui": "62427",
+   "rxnorm_name": "ursodeoxycholate",
+   "form_rxcui": "11065",
+   "form_name": "ursodiol",
+   "atc": "A05AA02",
+   "who_name": "ursodeoxycholic acid",
+   "source": "https://atcddd.fhi.no/atc_ddd_index/?code=A05AA02&showdescription=no"
+  },
+  {
+   "rxcui": "1546458",
+   "rxnorm_name": "picosulfurate",
+   "form_rxcui": "33688",
+   "form_name": "picosulfate sodium",
+   "atc": "A06AB08",
+   "who_name": "sodium picosulfate",
+   "source": "https://atcddd.fhi.no/atc_ddd_index/?code=A06AB08&showdescription=no"
+  },
+  {
+   "rxcui": "42547",
+   "rxnorm_name": "aurothiomalate",
+   "form_rxcui": "4981",
+   "form_name": "gold sodium thiomalate",
+   "atc": "M01CB01",
+   "who_name": "sodium aurothiomalate",
+   "source": "https://atcddd.fhi.no/atc_ddd_index/?code=M01CB01&showdescription=no"
+  },
+  {
+   "rxcui": "214461",
+   "rxnorm_name": "corticotropin-releasing hormone",
+   "form_rxcui": "1927940",
+   "form_name": "corticotropin-releasing factor, human",
+   "atc": "V04CD04",
+   "who_name": "corticorelin",
+   "source": "https://atcddd.fhi.no/atc_ddd_index/?code=V04CD04&showdescription=no"
+  }
+ ]
+}

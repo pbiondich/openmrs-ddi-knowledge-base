@@ -7,7 +7,7 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from derive_atc import same_substance  # noqa: E402
+from derive_atc import load_synonyms, same_substance, substance_key  # noqa: E402
 from query_kb import KB  # noqa: E402
 
 
@@ -43,6 +43,9 @@ class SaltFormCacheTest(unittest.TestCase):
         cls.kb = KB.load(os.path.join(ROOT, "out", "ddi_knowledge_base.json"))
         with open(os.path.join(ROOT, "src", "atc_cache.jsonl")) as f:
             cls.cache = {r["rxcui"]: r for r in map(json.loads, f)}
+        with open(os.path.join(ROOT, "src", "atc_form_synonyms.json")) as f:
+            cls.doc = json.load(f)
+        cls.synonyms = load_synonyms()
 
     def test_issue_drugs_carry_their_level_5_code(self):
         for name, code in (("Tiotropium", "R03BB04"), ("Levothyroxine", "H03AA01"), ("Valproic acid", "N03AG01")):
@@ -61,8 +64,23 @@ class SaltFormCacheTest(unittest.TestCase):
             rows = self.kb.resolve("rxcui:" + rx)
             self.assertTrue(r["atc"], rx)
             for form in r["via"]:
-                self.assertTrue(same_substance(form["name"], rows[0]["rxnorm_name"], [d["name"] for d in rows]),
+                self.assertTrue((rx, form["rxcui"]) in self.synonyms
+                                or same_substance(form["name"], rows[0]["rxnorm_name"], [d["name"] for d in rows]),
                                 (rx, form["name"]))
+
+    def test_confirmed_synonym_forms_give_the_drug_the_code_who_names_it_by(self):
+        # ursodiol is ursodeoxycholic acid: the name test cannot see it, so each entry cites the WHO ATC index,
+        # whose name for the code must be the knowledge-base drug's own name or that of a CIEL concept linked
+        # to it (WHO's "sodium picosulfate" is the salt of the row named "Picosulfuric acid").
+        self.assertEqual(len(self.doc["entries"]), 4)
+        for e in self.doc["entries"]:
+            rows = self.kb.resolve("rxcui:" + e["rxcui"])
+            self.assertEqual({d["rxnorm_name"] for d in rows}, {e["rxnorm_name"]}, e)
+            self.assertIn(e["atc"], e["source"])
+            for d in rows:
+                self.assertEqual(d["atc"], [e["atc"]], d["name"])
+                known = {substance_key(d["name"])} | {substance_key(c["name"]) for c in d["ciel"] if c["name"]}
+                self.assertIn(substance_key(e["who_name"]), known, d["name"])
 
 
 if __name__ == "__main__":

@@ -143,9 +143,12 @@ form instead: tiotropium has none, tiotropium bromide has `R03BB04` (issue #12).
 An ingredient with no code of its own therefore takes the codes of its
 precise-ingredient forms, but only of a form that names the same substance.
 Isosorbide's form is isosorbide mononitrate, a different drug, so it is refused.
-59 ingredients (65 drugs) get their codes this way, each recorded with the form
-it came from (`via` in `src/atc_cache.jsonl`); the 18 ingredients with a refused
-form are listed in `src/atc_forms_rejected.json` for review.
+A form that is the same substance under another name (RxNorm's ursodiol for
+ursodeoxycholic acid) is accepted when `src/atc_form_synonyms.json` lists it
+with the WHO ATC index entry that confirms it. 63 ingredients (69 drugs) get their
+codes this way, each recorded with the form it came from (`via` in
+`src/atc_cache.jsonl`); the 14 ingredients with a refused form are listed in
+`src/atc_forms_rejected.json` for review.
 
 Every resolved ingredient must also have an entry in both the ATC and brand-name
 caches. A missing entry fails the build; an explicit empty list is valid when
@@ -177,7 +180,7 @@ DDInter's bulk downloads offer files for only eight of the fourteen ATC anatomic
 
 | ATC | Group | Drugs | Interaction rows | In DDInter's bulk downloads |
 |---|---|---|---|---|
-| A | Alimentary tract and metabolism | 255 | 58,494 | yes |
+| A | Alimentary tract and metabolism | 257 | 59,193 | yes |
 | B | Blood and blood forming organs | 120 | 18,604 | yes |
 | C | Cardiovascular system | 212 | 67,221 | no |
 | D | Dermatologicals | 195 | 32,007 | yes |
@@ -185,14 +188,14 @@ DDInter's bulk downloads offer files for only eight of the fourteen ATC anatomic
 | H | Systemic hormonal preparations | 63 | 16,617 | yes |
 | J | Anti-infectives for systemic use | 241 | 53,015 | no |
 | L | Antineoplastic and immunomodulating agents | 352 | 98,216 | yes |
-| M | Musculo-skeletal system | 76 | 21,838 | no |
+| M | Musculo-skeletal system | 77 | 21,951 | no |
 | N | Nervous system | 300 | 103,754 | no |
 | P | Antiparasitic products | 40 | 7,054 | yes |
 | R | Respiratory system | 152 | 33,063 | yes |
 | S | Sensory organs | 213 | 38,433 | no |
-| V | Various | 80 | 10,118 | yes |
+| V | Various | 81 | 10,444 | yes |
 
-A row counts toward every group either drug belongs to. 377 drugs carry no ATC code, so they appear in no group here while still carrying their interactions: RxNorm publishes none for most of them (herbals, vaccines, allergens), some have a code only as part of a combination product (lopinavir, bictegravir), and 18 have a salt form whose code was refused as a different substance (`src/atc_forms_rejected.json`).
+A row counts toward every group either drug belongs to. 373 drugs carry no ATC code, so they appear in no group here while still carrying their interactions: RxNorm publishes none for most of them (herbals, vaccines, allergens), some have a code only as part of a combination product (lopinavir, bictegravir), and 14 have a salt form whose code was refused as a different substance (`src/atc_forms_rejected.json`).
 
 ## What it is not
 

@@ -1,6 +1,6 @@
 {
  "description": "Precise-ingredient forms that carry an ATC code derive_atc.py did not give to the ingredient, because the form does not name the same substance as the ingredient or as every drug on its RxCUI. Kept for review (issue #12).",
- "count": 18,
+ "count": 14,
  "rejected": {
   "1011": {
    "ingredient": "lymphocyte immune globulin, anti-thymocyte globulin",
@@ -98,21 +98,6 @@
     }
    ]
   },
-  "1546458": {
-   "ingredient": "picosulfurate",
-   "drugs": [
-    "Picosulfuric acid"
-   ],
-   "forms": [
-    {
-     "rxcui": "33688",
-     "name": "picosulfate sodium",
-     "atc": [
-      "A06AB08"
-     ]
-    }
-   ]
-  },
   "1599832": {
    "ingredient": "C1 esterase inhibitor",
    "drugs": [
@@ -149,21 +134,6 @@
      "name": "lutetium Lu 177 dotatate",
      "atc": [
       "V10XX04"
-     ]
-    }
-   ]
-  },
-  "214461": {
-   "ingredient": "corticotropin-releasing hormone",
-   "drugs": [
-    "Corticorelin"
-   ],
-   "forms": [
-    {
-     "rxcui": "1927940",
-     "name": "corticotropin-releasing factor, human",
-     "atc": [
-      "V04CD04"
      ]
     }
    ]
@@ -230,21 +200,6 @@
     }
    ]
   },
-  "42547": {
-   "ingredient": "aurothiomalate",
-   "drugs": [
-    "Sodium aurothiomalate"
-   ],
-   "forms": [
-    {
-     "rxcui": "4981",
-     "name": "gold sodium thiomalate",
-     "atc": [
-      "M01CB01"
-     ]
-    }
-   ]
-  },
   "4385": {
    "ingredient": "fibrinogen",
    "drugs": [
@@ -271,21 +226,6 @@
      "name": "isosorbide mononitrate",
      "atc": [
       "C01DA14"
-     ]
-    }
-   ]
-  },
-  "62427": {
-   "ingredient": "ursodeoxycholate",
-   "drugs": [
-    "Ursodeoxycholic acid"
-   ],
-   "forms": [
-    {
-     "rxcui": "11065",
-     "name": "ursodiol",
-     "atc": [
-      "A05AA02"
      ]
     }
    ]

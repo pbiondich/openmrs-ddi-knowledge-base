@@ -22,8 +22,10 @@ codes of its related PIN concepts, but only of a form that names the same
 substance: a PIN can also be a different agent (isosorbide's is isosorbide
 mononitrate, a nitrate; gallium's is the gallium-67 imaging agent). same_substance()
 decides, by comparing names with salt words dropped; a form it refuses is written
-to src/atc_forms_rejected.json for review rather than used. The cache row records
-the form a code came from under "via".
+to src/atc_forms_rejected.json for review rather than used. A form that is the same
+substance under another name (ursodiol for ursodeoxycholic acid) is accepted when
+src/atc_form_synonyms.json lists it with its WHO ATC index entry. The cache row
+records the form a code came from under "via".
 """
 import subprocess, json, os, re
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -31,6 +33,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 RX = "https://rxnav.nlm.nih.gov/REST"
 CACHE = "src/atc_cache.jsonl"
 REJECTED = "src/atc_forms_rejected.json"
+SYNONYMS = "src/atc_form_synonyms.json"
 ATC_LEVEL5_LEN = 7
 
 # Words that make a salt, hydrate or prodrug ester of the same substance. Deliberately without
@@ -85,7 +88,14 @@ def forms(rx):
             for c in g.get("conceptProperties") or []]
 
 
-def derive(rx, ingredient_name, drug_names):
+def load_synonyms():
+    """(ingredient rxcui, form rxcui) pairs confirmed as one substance under two names (ursodiol is
+    ursodeoxycholic acid), which the name test cannot see. Each cites the WHO ATC index entry."""
+    with open(SYNONYMS) as f:
+        return {(e["rxcui"], e["form_rxcui"]) for e in json.load(f)["entries"]}
+
+
+def derive(rx, ingredient_name, drug_names, synonyms=frozenset()):
     """(rx, codes, via, rejected): the ingredient's own codes, else those of its same-substance forms."""
     codes = atc5(rx)
     via, rejected = [], []
@@ -94,7 +104,7 @@ def derive(rx, ingredient_name, drug_names):
             form_codes = atc5(form_rx)
             if not form_codes:
                 continue
-            if same_substance(form_name, ingredient_name, drug_names):
+            if (rx, form_rx) in synonyms or same_substance(form_name, ingredient_name, drug_names):
                 via.append({"rxcui": form_rx, "name": form_name})
                 codes += [c for c in form_codes if c not in codes]
             else:
@@ -109,10 +119,11 @@ def main():
         ingredient[d["rxcui"]] = d["rxnorm_name"] or d["name"]
         rows.setdefault(d["rxcui"], []).append(d["name"])
     rxcuis = sorted(ingredient)
+    synonyms = load_synonyms()
 
     result = {}
     with ThreadPoolExecutor(max_workers=8) as ex:
-        futs = [ex.submit(derive, r, ingredient[r], rows[r]) for r in rxcuis]
+        futs = [ex.submit(derive, r, ingredient[r], rows[r], synonyms) for r in rxcuis]
         for n, fut in enumerate(as_completed(futs), 1):
             rx, codes, via, rejected = fut.result()
             result[rx] = (codes, via, rejected)
