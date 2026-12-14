@@ -21,7 +21,6 @@
 {"rxcui": "10169", "atc": ["D10AF06", "S01AB04"]}
 {"rxcui": "10171", "atc": ["J01EC02"]}
 {"rxcui": "10173", "atc": []}
-{"rxcui": "10178", "atc": ["J01EB03"]}
 {"rxcui": "10179", "atc": ["B05CA04", "D06BA04", "J01EB02", "S01AB01"]}
 {"rxcui": "10180", "atc": ["J01EC01"]}
 {"rxcui": "10205", "atc": ["M04AB02"]}
@@ -58,7 +57,7 @@
 {"rxcui": "10510", "atc": ["N05AF04"]}
 {"rxcui": "1056", "atc": ["B02AB01"]}
 {"rxcui": "105694", "atc": []}
-{"rxcui": "10582", "atc": []}
+{"rxcui": "10582", "atc": ["H03AA01"], "via": [{"rxcui": "40144", "name": "levothyroxine sodium"}]}
 {"rxcui": "10591", "atc": ["J01CA13"]}
 {"rxcui": "10594", "atc": ["B01AC05"]}
 {"rxcui": "10600", "atc": ["C07AA06", "S01ED01"]}
@@ -87,7 +86,7 @@
 {"rxcui": "108088", "atc": ["D07AB10", "S01BA10"]}
 {"rxcui": "10811", "atc": ["N04AA01"]}
 {"rxcui": "108118", "atc": ["D07AC13", "D07XC03", "R01AD09", "R03BA07"]}
-{"rxcui": "10814", "atc": []}
+{"rxcui": "10814", "atc": ["H03AA02"], "via": [{"rxcui": "142448", "name": "liothyronine sodium"}]}
 {"rxcui": "10824", "atc": ["S01ED04"]}
 {"rxcui": "10825", "atc": ["R06AD01"]}
 {"rxcui": "10827", "atc": ["N03AC02"]}
@@ -102,8 +101,8 @@
 {"rxcui": "1086769", "atc": ["N06AX24"]}
 {"rxcui": "10869", "atc": ["S01FA06"]}
 {"rxcui": "10898", "atc": ["N06AX02"]}
-{"rxcui": "1091", "atc": []}
-{"rxcui": "1091643", "atc": []}
+{"rxcui": "1091", "atc": ["B05XB01"], "via": [{"rxcui": "89918", "name": "arginine hydrochloride"}]}
+{"rxcui": "1091643", "atc": ["C09CA09"], "via": [{"rxcui": "1091642", "name": "azilsartan medoxomil"}]}
 {"rxcui": "10917", "atc": ["M03AA02"]}
 {"rxcui": "1091836", "atc": ["D05AX06", "R03DX07"]}
 {"rxcui": "1092437", "atc": ["L04AG04"]}
@@ -142,11 +141,11 @@
 {"rxcui": "11289", "atc": ["B01AA03"]}
 {"rxcui": "11359", "atc": []}
 {"rxcui": "11413", "atc": ["J05AF01"]}
-{"rxcui": "114202", "atc": []}
+{"rxcui": "114202", "atc": ["G01AD01"], "via": [{"rxcui": "28393", "name": "lactic acid"}]}
 {"rxcui": "114289", "atc": ["J05AE02"]}
 {"rxcui": "114477", "atc": ["N03AX14"]}
 {"rxcui": "1147220", "atc": ["L01EC01"]}
-{"rxcui": "11473", "atc": []}
+{"rxcui": "11473", "atc": ["M05BA03"], "via": [{"rxcui": "1546406", "name": "pamidronic acid"}]}
 {"rxcui": "1147320", "atc": ["L01FX05"]}
 {"rxcui": "11476", "atc": ["M05BA05"]}
 {"rxcui": "1148138", "atc": ["B06AC02"]}
@@ -156,7 +155,7 @@
 {"rxcui": "114979", "atc": ["A02BC04"]}
 {"rxcui": "1151", "atc": ["A11GA01", "G01AD03", "S01XA15"]}
 {"rxcui": "11516", "atc": ["H05BX03"]}
-{"rxcui": "115264", "atc": []}
+{"rxcui": "115264", "atc": ["M05BA06"], "via": [{"rxcui": "115265", "name": "ibandronic acid"}]}
 {"rxcui": "115452", "atc": []}
 {"rxcui": "115552", "atc": ["J01MA13"]}
 {"rxcui": "1156", "atc": ["L01XX02"]}
@@ -198,7 +197,7 @@
 {"rxcui": "1300701", "atc": ["A08AA11"]}
 {"rxcui": "1300786", "atc": ["G04BD12"]}
 {"rxcui": "1302966", "atc": ["L01XG02"]}
-{"rxcui": "1303098", "atc": []}
+{"rxcui": "1303098", "atc": ["R03BB05"], "via": [{"rxcui": "1303097", "name": "aclidinium bromide"}]}
 {"rxcui": "1306068", "atc": []}
 {"rxcui": "1306107", "atc": []}
 {"rxcui": "1306128", "atc": []}
@@ -209,7 +208,6 @@
 {"rxcui": "1307619", "atc": ["L01EA04"]}
 {"rxcui": "1307866", "atc": []}
 {"rxcui": "1309226", "atc": []}
-{"rxcui": "1310122", "atc": []}
 {"rxcui": "1310124", "atc": []}
 {"rxcui": "1310520", "atc": ["L04AK02"]}
 {"rxcui": "1310844", "atc": []}
@@ -221,7 +219,7 @@
 {"rxcui": "1312397", "atc": ["L01EX05"]}
 {"rxcui": "1313234", "atc": ["A16AX17"]}
 {"rxcui": "1314416", "atc": []}
-{"rxcui": "1316105", "atc": []}
+{"rxcui": "1316105", "atc": ["L01XL02"], "via": [{"rxcui": "1721264", "name": "talimogene laherparepvec"}]}
 {"rxcui": "132889", "atc": []}
 {"rxcui": "1329761", "atc": []}
 {"rxcui": "134404", "atc": ["G03GA04"]}
@@ -282,12 +280,11 @@
 {"rxcui": "1418", "atc": ["D10AE01"]}
 {"rxcui": "142131", "atc": ["A12CC05"]}
 {"rxcui": "1422", "atc": []}
-{"rxcui": "1423803", "atc": []}
+{"rxcui": "1423803", "atc": ["B05XA14"], "via": [{"rxcui": "1595589", "name": "sodium glycerophosphate"}]}
 {"rxcui": "1424", "atc": ["N04AC01"]}
 {"rxcui": "1424884", "atc": []}
 {"rxcui": "1424911", "atc": ["L01EC02"]}
 {"rxcui": "1425099", "atc": ["L01EE01"]}
-{"rxcui": "1426463", "atc": []}
 {"rxcui": "1426853", "atc": []}
 {"rxcui": "1426872", "atc": ["V04CX06"]}
 {"rxcui": "1427222", "atc": ["H05AA03"]}
@@ -314,7 +311,7 @@
 {"rxcui": "14845", "atc": ["S01EA03"]}
 {"rxcui": "1484911", "atc": ["J05AP08"]}
 {"rxcui": "14851", "atc": ["N03AG04"]}
-{"rxcui": "1487514", "atc": []}
+{"rxcui": "1487514", "atc": ["R03BB07"], "via": [{"rxcui": "1487512", "name": "umeclidinium bromide"}]}
 {"rxcui": "1488564", "atc": ["A10BK01"]}
 {"rxcui": "1489913", "atc": ["C01CA27"]}
 {"rxcui": "149", "atc": ["C07AB04"]}
@@ -359,7 +356,7 @@
 {"rxcui": "1547611", "atc": ["J01XA05"]}
 {"rxcui": "1549330", "atc": []}
 {"rxcui": "1549967", "atc": []}
-{"rxcui": "155046", "atc": []}
+{"rxcui": "155046", "atc": ["C05BA04", "G04BX15"], "via": [{"rxcui": "134413", "name": "pentosan polysulphate sodium"}]}
 {"rxcui": "155080", "atc": ["V04CX03"]}
 {"rxcui": "155122", "atc": ["A06AB04"]}
 {"rxcui": "1551291", "atc": ["A10BJ05"]}
@@ -399,7 +396,7 @@
 {"rxcui": "161", "atc": ["N02BE01"]}
 {"rxcui": "1622", "atc": ["L01DC01"]}
 {"rxcui": "1649480", "atc": ["C01EB17"]}
-{"rxcui": "16521", "atc": []}
+{"rxcui": "16521", "atc": ["J05AF08"], "via": [{"rxcui": "141400", "name": "adefovir dipivoxil"}]}
 {"rxcui": "1653781", "atc": ["A07DA06"]}
 {"rxcui": "1655922", "atc": []}
 {"rxcui": "1656052", "atc": ["B01AC25"]}
@@ -554,7 +551,7 @@
 {"rxcui": "1963", "atc": []}
 {"rxcui": "196319", "atc": ["V03AF08"]}
 {"rxcui": "19666", "atc": ["C01DX19"]}
-{"rxcui": "19685", "atc": []}
+{"rxcui": "19685", "atc": ["C01BD02"], "via": [{"rxcui": "1737", "name": "bretylium tosylate"}]}
 {"rxcui": "197", "atc": ["R05CB01", "S01XA08", "V03AB23"]}
 {"rxcui": "19737", "atc": ["S01BC11"]}
 {"rxcui": "19831", "atc": ["A07EA06", "D07AC09", "R01AD05", "R03BA02"]}
@@ -671,7 +668,7 @@
 {"rxcui": "214485", "atc": []}
 {"rxcui": "214549", "atc": []}
 {"rxcui": "214555", "atc": ["L04AB01"]}
-{"rxcui": "214582", "atc": []}
+{"rxcui": "214582", "atc": ["L03AX13"], "via": [{"rxcui": "84375", "name": "glatiramer acetate"}]}
 {"rxcui": "214688", "atc": ["A12CC06"]}
 {"rxcui": "214824", "atc": ["V03AE02"]}
 {"rxcui": "2166040", "atc": ["L04AC18"]}
@@ -713,7 +710,7 @@
 {"rxcui": "221050", "atc": []}
 {"rxcui": "221147", "atc": []}
 {"rxcui": "22178", "atc": ["J06BB09"]}
-{"rxcui": "2221", "atc": []}
+{"rxcui": "2221", "atc": ["V03AG01"], "via": [{"rxcui": "342965", "name": "cellulose sodium phosphate"}]}
 {"rxcui": "22299", "atc": ["J01XX09"]}
 {"rxcui": "2231", "atc": ["J01DB01"]}
 {"rxcui": "2236", "atc": ["J01DB03"]}
@@ -734,7 +731,7 @@
 {"rxcui": "2265712", "atc": ["A16AX16"]}
 {"rxcui": "2267582", "atc": ["L01FD04"]}
 {"rxcui": "2268216", "atc": ["N02CD04"]}
-{"rxcui": "2268307", "atc": []}
+{"rxcui": "2268307", "atc": ["L01FX13"], "via": [{"rxcui": "2277607", "name": "enfortumab vedotin"}]}
 {"rxcui": "22696", "atc": ["R06AB06"]}
 {"rxcui": "22697", "atc": ["R06AB02"]}
 {"rxcui": "22713", "atc": ["N02AX03"]}
@@ -766,7 +763,7 @@
 {"rxcui": "22968", "atc": ["G03DB08"]}
 {"rxcui": "23024", "atc": ["A07DA04"]}
 {"rxcui": "23043", "atc": ["D07AC19", "S01BA16"]}
-{"rxcui": "23066", "atc": []}
+{"rxcui": "23066", "atc": ["L01XD01"], "via": [{"rxcui": "333848", "name": "porfimer sodium"}]}
 {"rxcui": "23088", "atc": ["N02AA08"]}
 {"rxcui": "231049", "atc": ["N02CC06"]}
 {"rxcui": "23163", "atc": []}
@@ -781,21 +778,21 @@
 {"rxcui": "234416", "atc": ["V03AE03"]}
 {"rxcui": "2346", "atc": ["L01AA02"]}
 {"rxcui": "2348", "atc": ["D06AX02", "D10AF03", "G01AA05", "J01BA01", "S01AA01", "S02AA01", "S03AA08"]}
-{"rxcui": "2353", "atc": []}
+{"rxcui": "2353", "atc": ["N05BA05"], "via": [{"rxcui": "2607", "name": "clorazepate dipotassium"}]}
 {"rxcui": "2354", "atc": ["R06AE04"]}
 {"rxcui": "235479", "atc": []}
 {"rxcui": "235496", "atc": []}
 {"rxcui": "2356", "atc": ["N05BA02"]}
 {"rxcui": "2358", "atc": ["A01AB03", "B05CA02", "D08AC02", "D09AA12", "R02AA05", "S01AX09", "S02AA09", "S03AA04"]}
 {"rxcui": "2359268", "atc": ["L01EN02"]}
-{"rxcui": "2360231", "atc": []}
+{"rxcui": "2360231", "atc": ["L01FX17"], "via": [{"rxcui": "2360232", "name": "sacituzumab govitecan"}]}
 {"rxcui": "2360598", "atc": []}
 {"rxcui": "2361285", "atc": ["L01EH03"]}
 {"rxcui": "2362165", "atc": ["L01EP01", "L01EX17"]}
 {"rxcui": "2362167", "atc": ["N04BX04"]}
 {"rxcui": "236279", "atc": []}
 {"rxcui": "236344", "atc": []}
-{"rxcui": "23651", "atc": []}
+{"rxcui": "23651", "atc": ["M03AC07"], "via": [{"rxcui": "49275", "name": "doxacurium chloride"}]}
 {"rxcui": "236665", "atc": ["G02CX04"]}
 {"rxcui": "236778", "atc": ["G04BD09"]}
 {"rxcui": "236809", "atc": []}
@@ -814,7 +811,7 @@
 {"rxcui": "2384449", "atc": []}
 {"rxcui": "2387211", "atc": ["L01FX12"]}
 {"rxcui": "2387277", "atc": ["L01XL06"]}
-{"rxcui": "2387302", "atc": []}
+{"rxcui": "2387302", "atc": ["N01AX11", "N07XX04"], "via": [{"rxcui": "9899", "name": "sodium oxybate"}]}
 {"rxcui": "2387834", "atc": ["L01FX15"]}
 {"rxcui": "2390935", "atc": ["M09AX10"]}
 {"rxcui": "2391541", "atc": ["L04AC19"]}
@@ -833,7 +830,7 @@
 {"rxcui": "2418", "atc": ["A11CC05"]}
 {"rxcui": "24464", "atc": []}
 {"rxcui": "2447", "atc": ["C10AC01"]}
-{"rxcui": "2449", "atc": []}
+{"rxcui": "2449", "atc": ["N02BA03"], "via": [{"rxcui": "20974", "name": "choline salicylate"}]}
 {"rxcui": "24591", "atc": ["G03DC06"]}
 {"rxcui": "24605", "atc": ["M01AB08"]}
 {"rxcui": "2463114", "atc": []}
@@ -867,7 +864,7 @@
 {"rxcui": "25033", "atc": ["J01DD08"]}
 {"rxcui": "25037", "atc": ["J01DD15"]}
 {"rxcui": "25120", "atc": ["R01AD04", "R03BA03"]}
-{"rxcui": "25126", "atc": []}
+{"rxcui": "25126", "atc": ["C05AA10", "D07AC04", "S01BA15", "S02BA08"], "via": [{"rxcui": "4461", "name": "fluocinolone acetonide"}]}
 {"rxcui": "25138", "atc": ["S01JA01"]}
 {"rxcui": "25255", "atc": ["R03AC13", "R03CC15"]}
 {"rxcui": "2531288", "atc": ["A16AX19"]}
@@ -899,7 +896,7 @@
 {"rxcui": "2551", "atc": ["J01MA02", "S01AE03", "S02AA15", "S03AA07"]}
 {"rxcui": "2555", "atc": ["L01XA01"]}
 {"rxcui": "2556", "atc": ["N06AB04"]}
-{"rxcui": "2556617", "atc": []}
+{"rxcui": "2556617", "atc": ["V09IX16"], "via": [{"rxcui": "2556616", "name": "piflufolastat F-18"}]}
 {"rxcui": "2557200", "atc": []}
 {"rxcui": "2557217", "atc": ["N06DX03"]}
 {"rxcui": "2557372", "atc": ["L04AJ03", "S01XA31"]}
@@ -918,14 +915,14 @@
 {"rxcui": "2569089", "atc": ["V03AX04"]}
 {"rxcui": "2569562", "atc": ["H01AC09"]}
 {"rxcui": "2570736", "atc": ["L01EB10"]}
-{"rxcui": "2571074", "atc": []}
-{"rxcui": "2571095", "atc": []}
+{"rxcui": "2571074", "atc": ["A05AX04"], "via": [{"rxcui": "2571073", "name": "maralixibat chloride"}]}
+{"rxcui": "2571095", "atc": ["L01FX23"], "via": [{"rxcui": "2571094", "name": "tisotumab vedotin"}]}
 {"rxcui": "2571813", "atc": ["N02CD07"]}
-{"rxcui": "2571854", "atc": []}
-{"rxcui": "2571858", "atc": []}
+{"rxcui": "2571854", "atc": ["V09AB03"], "via": [{"rxcui": "1426874", "name": "ioflupane I-123"}]}
+{"rxcui": "2571858", "atc": ["V09AX07"], "via": [{"rxcui": "2372689", "name": "flortaucipir F-18"}]}
 {"rxcui": "2572100", "atc": ["L04AJ05"]}
 {"rxcui": "2578", "atc": ["D04AA14", "R06AA04"]}
-{"rxcui": "257844", "atc": []}
+{"rxcui": "257844", "atc": ["M01AG01"], "via": [{"rxcui": "6693", "name": "mefenamic acid"}]}
 {"rxcui": "25789", "atc": ["A10BB12"]}
 {"rxcui": "2582", "atc": ["D10AF01", "G01AA10", "J01FF01"]}
 {"rxcui": "258326", "atc": ["N06AX25"]}
@@ -959,7 +956,7 @@
 {"rxcui": "2595243", "atc": ["L01EJ03"]}
 {"rxcui": "2596", "atc": ["G03GB02"]}
 {"rxcui": "2597", "atc": ["N06AA04"]}
-{"rxcui": "2597054", "atc": []}
+{"rxcui": "2597054", "atc": ["V10XX05"], "via": [{"rxcui": "2597053", "name": "lutetium Lu 177 vipivotide tetraxetan"}]}
 {"rxcui": "2598", "atc": ["N03AE01"]}
 {"rxcui": "2599", "atc": ["C02AC01", "N02CX02", "S01EA04"]}
 {"rxcui": "2599518", "atc": ["J05AB17"]}
@@ -1099,7 +1096,7 @@
 {"rxcui": "29787", "atc": []}
 {"rxcui": "298665", "atc": ["S01BC10"]}
 {"rxcui": "298869", "atc": ["C03DA04"]}
-{"rxcui": "29899", "atc": []}
+{"rxcui": "29899", "atc": ["A06AH01"], "via": [{"rxcui": "979111", "name": "methylnaltrexone bromide"}]}
 {"rxcui": "29950", "atc": []}
 {"rxcui": "299635", "atc": ["L04AA15"]}
 {"rxcui": "30009", "atc": ["A10BF02"]}
@@ -1107,7 +1104,7 @@
 {"rxcui": "300195", "atc": ["J05AF07"]}
 {"rxcui": "3002", "atc": ["L01AA01"]}
 {"rxcui": "3007", "atc": ["J04AB01"]}
-{"rxcui": "30077", "atc": []}
+{"rxcui": "30077", "atc": ["M03AC10"], "via": [{"rxcui": "52796", "name": "mivacurium chloride"}]}
 {"rxcui": "3008", "atc": ["L04AD01", "S01XA18"]}
 {"rxcui": "30125", "atc": ["N06BA07"]}
 {"rxcui": "3013", "atc": ["R06AX02"]}
@@ -1148,7 +1145,7 @@
 {"rxcui": "319780", "atc": []}
 {"rxcui": "319864", "atc": ["M03AC11"]}
 {"rxcui": "31994", "atc": []}
-{"rxcui": "321064", "atc": []}
+{"rxcui": "321064", "atc": ["C09CA08"], "via": [{"rxcui": "118463", "name": "olmesartan medoxomil"}]}
 {"rxcui": "321208", "atc": ["B01AX05"]}
 {"rxcui": "321952", "atc": ["D11AH02"]}
 {"rxcui": "321988", "atc": ["N06AB10"]}
@@ -1201,7 +1198,7 @@
 {"rxcui": "3368", "atc": ["G03CB01", "G03CC02"]}
 {"rxcui": "337068", "atc": ["L01XD03"]}
 {"rxcui": "33738", "atc": ["A10BG03"]}
-{"rxcui": "33742", "atc": []}
+{"rxcui": "33742", "atc": ["M03AC06"], "via": [{"rxcui": "66983", "name": "pipecuronium bromide"}]}
 {"rxcui": "337523", "atc": ["L01DC04"]}
 {"rxcui": "337525", "atc": ["L01EB02"]}
 {"rxcui": "337623", "atc": ["R05CB13"]}
@@ -1297,7 +1294,7 @@
 {"rxcui": "37418", "atc": ["N02CC01"]}
 {"rxcui": "3743", "atc": ["D01AC03", "G01AF05"]}
 {"rxcui": "3752", "atc": ["V04CX07"]}
-{"rxcui": "3755", "atc": []}
+{"rxcui": "3755", "atc": ["S01XA05"], "via": [{"rxcui": "3539", "name": "edetate disodium"}]}
 {"rxcui": "376", "atc": ["H01AA01"]}
 {"rxcui": "37617", "atc": ["J01CG02"]}
 {"rxcui": "37776", "atc": ["L01AX03"]}
@@ -1314,7 +1311,7 @@
 {"rxcui": "38413", "atc": ["C03CA04"]}
 {"rxcui": "384455", "atc": ["J01AA12"]}
 {"rxcui": "38454", "atc": ["C09AA10"]}
-{"rxcui": "38574", "atc": []}
+{"rxcui": "38574", "atc": ["N05CC01"], "via": [{"rxcui": "2344", "name": "chloral hydrate"}]}
 {"rxcui": "38685", "atc": ["R06AA10"]}
 {"rxcui": "386992", "atc": []}
 {"rxcui": "38782", "atc": ["L02AE04"]}
@@ -1344,7 +1341,7 @@
 {"rxcui": "402316", "atc": ["A16AX06"]}
 {"rxcui": "4024", "atc": ["C04AE01"]}
 {"rxcui": "4025", "atc": ["N02CA02"]}
-{"rxcui": "40254", "atc": []}
+{"rxcui": "40254", "atc": ["N03AG01"], "via": [{"rxcui": "11118", "name": "valproic acid"}]}
 {"rxcui": "4053", "atc": ["D10AF02", "J01FA01", "S01AA17"]}
 {"rxcui": "40575", "atc": []}
 {"rxcui": "4077", "atc": ["N05CD04"]}
@@ -1390,13 +1387,13 @@
 {"rxcui": "42547", "atc": []}
 {"rxcui": "4256", "atc": ["B02BD08"]}
 {"rxcui": "4257", "atc": ["B02BD02"]}
-{"rxcui": "42588", "atc": []}
+{"rxcui": "42588", "atc": ["A05AA01"], "via": [{"rxcui": "2323", "name": "chenodeoxycholic acid"}]}
 {"rxcui": "42612", "atc": ["A07EB01", "D11AH03", "R01AC01", "R03BC01", "S01GX01"]}
 {"rxcui": "4262", "atc": ["B02BD13"]}
 {"rxcui": "42625", "atc": []}
-{"rxcui": "42627", "atc": []}
+{"rxcui": "42627", "atc": ["D11AX24"], "via": [{"rxcui": "3194", "name": "deoxycholic acid"}]}
 {"rxcui": "42635", "atc": ["B05AA05"]}
-{"rxcui": "42682", "atc": []}
+{"rxcui": "42682", "atc": ["M05BA01"], "via": [{"rxcui": "1356715", "name": "etidronic acid"}]}
 {"rxcui": "4271", "atc": ["B02BD07"]}
 {"rxcui": "42736", "atc": ["V03AF02"]}
 {"rxcui": "4278", "atc": ["A02BA03"]}
@@ -1409,7 +1406,7 @@
 {"rxcui": "4337", "atc": ["N01AH01", "N02AB03"]}
 {"rxcui": "435", "atc": ["R03AC02", "R03CC02"]}
 {"rxcui": "43611", "atc": ["S01EE01"]}
-{"rxcui": "4385", "atc": []}
+{"rxcui": "4385", "atc": ["B02BB01"], "via": [{"rxcui": "2264108", "name": "fibrinogen, human"}]}
 {"rxcui": "44151", "atc": ["L01BB06"]}
 {"rxcui": "44157", "atc": ["L01BB04", "L04AA40"]}
 {"rxcui": "44281", "atc": ["N07AX03"]}
@@ -1436,7 +1433,7 @@
 {"rxcui": "4601", "atc": ["G01AX06"]}
 {"rxcui": "460132", "atc": ["J05AE10"]}
 {"rxcui": "4603", "atc": ["C03CA01"]}
-{"rxcui": "46041", "atc": []}
+{"rxcui": "46041", "atc": ["M05BA04"], "via": [{"rxcui": "236083", "name": "alendronic acid"}]}
 {"rxcui": "461016", "atc": ["N05CF04"]}
 {"rxcui": "4626", "atc": ["V04CE01"]}
 {"rxcui": "46303", "atc": ["N05AL05"]}
@@ -1506,7 +1503,7 @@
 {"rxcui": "52769", "atc": ["C01CE02"]}
 {"rxcui": "5293", "atc": ["D08AE01"]}
 {"rxcui": "5296", "atc": ["L01XX03"]}
-{"rxcui": "5333", "atc": []}
+{"rxcui": "5333", "atc": ["L03AX14", "V04CG03"], "via": [{"rxcui": "142136", "name": "histamine dihydrochloride"}, {"rxcui": "26925", "name": "histamine phosphate"}]}
 {"rxcui": "5363", "atc": []}
 {"rxcui": "53654", "atc": ["J05AG01"]}
 {"rxcui": "54214", "atc": []}
@@ -1571,7 +1568,7 @@
 {"rxcui": "5967", "atc": ["V08AC06"]}
 {"rxcui": "596723", "atc": ["C10AA06"]}
 {"rxcui": "596724", "atc": ["L01XX35"]}
-{"rxcui": "5973", "atc": []}
+{"rxcui": "5973", "atc": ["V08AB03"], "via": [{"rxcui": "1426458", "name": "ioxaglic acid"}]}
 {"rxcui": "597392", "atc": ["J06BB07"]}
 {"rxcui": "59744", "atc": ["L03AB09"]}
 {"rxcui": "5975", "atc": ["R05CA04", "V03AB01"]}
@@ -1617,10 +1614,10 @@
 {"rxcui": "616739", "atc": ["N04BC09"]}
 {"rxcui": "616877", "atc": ["H01AC05"]}
 {"rxcui": "61805", "atc": ["A16AX04"]}
-{"rxcui": "618060", "atc": []}
-{"rxcui": "618278", "atc": []}
+{"rxcui": "618060", "atc": ["A16AX01"], "via": [{"rxcui": "6417", "name": "thioctic acid"}]}
+{"rxcui": "618278", "atc": ["D10AX03"], "via": [{"rxcui": "18602", "name": "azelaic acid"}]}
 {"rxcui": "618371", "atc": []}
-{"rxcui": "618425", "atc": []}
+{"rxcui": "618425", "atc": ["J01MB02"], "via": [{"rxcui": "7240", "name": "nalidixic acid"}]}
 {"rxcui": "6185", "atc": ["C07AG01"]}
 {"rxcui": "618597", "atc": []}
 {"rxcui": "618771", "atc": []}
@@ -1632,10 +1629,10 @@
 {"rxcui": "623", "atc": ["N07AA30"]}
 {"rxcui": "623033", "atc": ["A06AX03"]}
 {"rxcui": "623400", "atc": ["N03AX18"]}
-{"rxcui": "62349", "atc": []}
-{"rxcui": "62372", "atc": []}
+{"rxcui": "62349", "atc": ["C03CC01"], "via": [{"rxcui": "4109", "name": "ethacrynic acid"}]}
+{"rxcui": "62372", "atc": ["D03AX05", "M09AX01", "R01AX09", "S01KA01"], "via": [{"rxcui": "5463", "name": "hyaluronic acid"}]}
 {"rxcui": "62427", "atc": []}
-{"rxcui": "6313", "atc": []}
+{"rxcui": "6313", "atc": ["V03AF03"], "via": [{"rxcui": "225852", "name": "leucovorin calcium"}]}
 {"rxcui": "632", "atc": ["L01DC03"]}
 {"rxcui": "636827", "atc": ["R05CA09"]}
 {"rxcui": "6371", "atc": ["P02CE01"]}
@@ -1697,7 +1694,7 @@
 {"rxcui": "68092", "atc": ["H01CB03"]}
 {"rxcui": "68099", "atc": ["J05AB09", "S01AD07"]}
 {"rxcui": "6813", "atc": ["N07BC02"]}
-{"rxcui": "68139", "atc": []}
+{"rxcui": "68139", "atc": ["M03AC09"], "via": [{"rxcui": "32521", "name": "rocuronium bromide"}]}
 {"rxcui": "68149", "atc": []}
 {"rxcui": "6816", "atc": ["N06BA03"]}
 {"rxcui": "68244", "atc": ["J05AF05"]}
@@ -1728,7 +1725,7 @@
 {"rxcui": "69036", "atc": ["N03AF03"]}
 {"rxcui": "6904", "atc": ["G03BA02", "G03EK01"]}
 {"rxcui": "6911", "atc": ["N02CA04"]}
-{"rxcui": "69120", "atc": []}
+{"rxcui": "69120", "atc": ["R03BB04"], "via": [{"rxcui": "393575", "name": "tiotropium bromide"}]}
 {"rxcui": "6915", "atc": ["A03FA01"]}
 {"rxcui": "6916", "atc": ["C03BA08"]}
 {"rxcui": "6918", "atc": ["C07AB02"]}
@@ -1759,7 +1756,7 @@
 {"rxcui": "704", "atc": ["N06AA09"]}
 {"rxcui": "7052", "atc": ["N02AA01"]}
 {"rxcui": "70561", "atc": ["A04AA05"]}
-{"rxcui": "70602", "atc": []}
+{"rxcui": "70602", "atc": ["A09AB01"], "via": [{"rxcui": "91269", "name": "glutamic acid hydrochloride"}]}
 {"rxcui": "70619", "atc": []}
 {"rxcui": "709271", "atc": ["L04AB05"]}
 {"rxcui": "711942", "atc": ["B02BX05"]}
@@ -1771,7 +1768,7 @@
 {"rxcui": "719", "atc": ["N05CA02"]}
 {"rxcui": "719872", "atc": ["J05AJ01"]}
 {"rxcui": "720825", "atc": ["G04CA04"]}
-{"rxcui": "7213", "atc": []}
+{"rxcui": "7213", "atc": ["R01AX03", "R03BB01"], "via": [{"rxcui": "203212", "name": "ipratropium bromide"}]}
 {"rxcui": "72143", "atc": ["G03XC01"]}
 {"rxcui": "722", "atc": ["N06AA17"]}
 {"rxcui": "72236", "atc": ["N03AB05"]}
@@ -1846,7 +1843,7 @@
 {"rxcui": "7676", "atc": ["A07DA02", "N02AA02"]}
 {"rxcui": "7688", "atc": ["R03AB03", "R03CB03"]}
 {"rxcui": "76895", "atc": ["B01AD07"]}
-{"rxcui": "7715", "atc": []}
+{"rxcui": "7715", "atc": ["M03BC01", "N04AB02"], "via": [{"rxcui": "202723", "name": "orphenadrine hydrochloride"}, {"rxcui": "7716", "name": "orphenadrine citrate"}]}
 {"rxcui": "77492", "atc": ["G04CA02"]}
 {"rxcui": "77655", "atc": ["M05BA08"]}
 {"rxcui": "7773", "atc": ["J01CF04"]}
@@ -1889,7 +1886,7 @@
 {"rxcui": "798372", "atc": []}
 {"rxcui": "7984", "atc": ["J01CE02"]}
 {"rxcui": "798444", "atc": []}
-{"rxcui": "7994", "atc": []}
+{"rxcui": "7994", "atc": ["P01CX01"], "via": [{"rxcui": "7995", "name": "pentamidine isethionate"}]}
 {"rxcui": "8001", "atc": ["N02AD01"]}
 {"rxcui": "8004", "atc": ["N05CA01"]}
 {"rxcui": "8011", "atc": ["L01XX08"]}
@@ -1913,12 +1910,12 @@
 {"rxcui": "8160", "atc": ["M01AA01", "M02AA01"]}
 {"rxcui": "8163", "atc": ["C01CA06", "C05AX06", "R01AA04", "R01AB01", "R01BA03", "S01FB01", "S01GA05"]}
 {"rxcui": "816346", "atc": ["A02BC06"]}
-{"rxcui": "81647", "atc": []}
+{"rxcui": "81647", "atc": ["A16AX03"], "via": [{"rxcui": "214837", "name": "sodium phenylbutyrate"}]}
 {"rxcui": "8175", "atc": ["R01BA01"]}
 {"rxcui": "8183", "atc": ["N03AB02"]}
 {"rxcui": "81864", "atc": ["D11AH04", "L01XF02"]}
 {"rxcui": "819300", "atc": ["L04AB06"]}
-{"rxcui": "82003", "atc": []}
+{"rxcui": "82003", "atc": ["A06AA02"], "via": [{"rxcui": "71722", "name": "docusate sodium"}]}
 {"rxcui": "82088", "atc": []}
 {"rxcui": "82122", "atc": ["J01MA12", "S01AE05"]}
 {"rxcui": "82819", "atc": ["N07BB03"]}
